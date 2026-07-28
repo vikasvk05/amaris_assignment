@@ -1,0 +1,7 @@
+version: 2
+
+sources:
+  - name: amaris_task_raw_layer
+    database: learning-gcp-self-test
+    tables:
+      - name: sales_raw

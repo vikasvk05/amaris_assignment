@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: hub_customer
+    columns:
+      - name: customer_hk
+        tests:
+          - unique
+          - not_null
+
+  - name: hub_product
+    columns:
+      - name: product_hk
+        tests:
+          - unique
+          - not_null
+
+  - name: link_customer_product
+    columns:
+      - name: link_hk
+        tests:
+          - unique
+          - not_null
