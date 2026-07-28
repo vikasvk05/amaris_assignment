@@ -55,3 +55,12 @@ git branch -M main
 git remote add origin <repo-url>
 git push -u origin main
 ```
+## Execution Example
+
+Below is an example of a successful `dbt run` execution:
+
+![dbt run success](docs/hub_customer.PNG)
+
+And an example of `dbt test` output:
+
+![dbt test results](docs/execution_logs.PNG)
