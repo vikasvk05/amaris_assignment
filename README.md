@@ -63,4 +63,4 @@ Below is an example of a successful `dbt run` execution:
 
 And an example of `dbt test` output:
 
-![dbt test results](docs/execution logs.PNG)
+![dbt test results](docs/execution_logs.PNG)
