@@ -59,7 +59,7 @@ git push -u origin main
 
 Below is an example of a successful `dbt run` execution:
 
-![dbt run success](docs/images/dbt_run_success.png)
+![dbt run success](docs/hub_customer.PNG)
 
 And an example of `dbt test` output:
 
